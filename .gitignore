@@ -1,0 +1,5 @@
+# Brand files and images stay local, not on the website
+brand/
+*.png
+.DS_Store
+.claude/
